@@ -2,9 +2,8 @@
 int main(){
   // mensagens
 	printf("Mackenzie - FCI\n");
-	printf("Ciencia da Computacao\n");
-	printf("Turma - 02P\n");
 	printf("Algoritmos e Programacao II\n");
+	printf("Ciência da Computação\n");
 	return 0;
 }
 	
